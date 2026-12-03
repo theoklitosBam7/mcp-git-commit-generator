@@ -37,11 +37,11 @@ This server configures Streamable HTTP as stateless JSON because its tools do no
 
 ## Requirements
 
-- Python 3.14 or later.
+- Python 3.15 or later.
 - Git.
 - An MCP-compatible client.
 - Optional: Docker.
-- Optional: Node.js 22.19 or later for MCP Inspector v2.
+- Optional: Node.js 26.12.1 or later for MCP Inspector v2.
 
 ## Install
 
@@ -222,7 +222,7 @@ For Docker, prefer a narrow read-only repository mount instead of mounting the w
 
 1. Update `version` in `pyproject.toml`.
 2. Run all checks and refresh both lockfiles.
-3. Create a matching tag, for example `v3.0.0`.
+3. Create a matching tag, for example `v3.1.0`.
 4. Push the tag.
 
 Tag pushes build and publish the Python package and container image. PyPI uses trusted publishing.

@@ -1,6 +1,6 @@
 [project]
 name = "mcp-git-commit-generator"
-version = "3.0.0"
+version = "3.1.0"
 description = "Generate conventional commit messages from your staged git changes using Model Context Protocol (MCP)."
 authors = [{ name = "Theoklitos Bampouris", email = "th.bampouris@gmail.com" }]
 license = { text = "MIT" }
@@ -16,10 +16,10 @@ keywords = [
     "conventional commit messages",
 ]
 readme = "README.md"
-requires-python = ">=3.14.0"
+requires-python = ">=3.15.0"
 classifiers = [
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Operating System :: OS Independent",
 ]
 dependencies = [
