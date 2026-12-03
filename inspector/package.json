@@ -4,12 +4,12 @@
   "description": "Development launcher for the MCP Inspector.",
   "private": true,
   "engines": {
-    "node": ">=22.19.0"
+    "node": ">=26.12.1"
   },
   "scripts": {
     "dev:inspector": "mcp-inspector"
   },
   "devDependencies": {
-    "@modelcontextprotocol/inspector": "2.16.0"
+    "@modelcontextprotocol/inspector": "2.17.0"
   }
 }
