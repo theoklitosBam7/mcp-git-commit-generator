@@ -16,10 +16,10 @@ keywords = [
     "conventional commit messages",
 ]
 readme = "README.md"
-requires-python = ">=3.14.0"
+requires-python = ">=3.15.0"
 classifiers = [
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Operating System :: OS Independent",
 ]
 dependencies = [

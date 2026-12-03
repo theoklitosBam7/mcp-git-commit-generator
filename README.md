@@ -37,11 +37,11 @@ This server configures Streamable HTTP as stateless JSON because its tools do no
 
 ## Requirements
 
-- Python 3.14 or later.
+- Python 3.15 or later.
 - Git.
 - An MCP-compatible client.
 - Optional: Docker.
-- Optional: Node.js 22.19 or later for MCP Inspector v2.
+- Optional: Node.js 26.12.1 or later for MCP Inspector v2.
 
 ## Install
 
