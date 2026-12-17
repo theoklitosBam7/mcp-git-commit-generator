@@ -41,7 +41,7 @@ This server configures Streamable HTTP as stateless JSON because its tools do no
 - Git.
 - An MCP-compatible client.
 - Optional: Docker.
-- Optional: Node.js 26.12.1 or later for MCP Inspector v2.
+- Optional: Node.js 26.15.1 or later for MCP Inspector v2.
 
 ## Install
 
